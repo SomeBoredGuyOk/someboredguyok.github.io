@@ -28,7 +28,7 @@ export const RefSchema = z.object({
   hidden: z.string()
   .trim()
   .toLowerCase()
-  .pipe(z.enum(['true', 'false']))
+  .pipe(z.enum(['true', 'false', '']))
   .transform((val) => val === 'true'),
 })
 export const ModelSchema = z.object({

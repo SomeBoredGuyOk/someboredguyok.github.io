@@ -197,7 +197,15 @@ watch(currentRef, (newCurrentRef, oldCurrentRef) => {
           v-model="selectedModels"
         ></UInputMenu>
       </div>
-
+      <UChart
+        :data="[
+          {
+            rating: '5',
+            amount: 1,
+          }
+        ]"
+        type="bar"
+      ></UChart>
       <div class="grid grid-cols-3 sm:grid-cols-6 md:grid-cols-8 gap-1">
         <div v-if="refs.length > 0" v-for="ref in filteredRefs"
           class="aspect-3/4 overflow-hidden flex justify-center relative group"
